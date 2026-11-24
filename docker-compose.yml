@@ -1,0 +1,6 @@
+services:
+  redash:
+    image: redash/redash:preview
+    restart: unless-stopped
+    environment:
+      TZ: Asia/Shanghai
