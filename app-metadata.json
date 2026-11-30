@@ -8,6 +8,5 @@
     "linux/amd64",
     "linux/arm64"
   ],
-  "description": "Browser-based data platform for querying SQL and NoSQL sources, building visualizations and dashboards, sharing results, scheduling refreshes, and configuring alerts.",
-  "submission_status": "not_submitted"
+  "description": "Browser-based data platform for querying SQL and NoSQL sources, building visualizations and dashboards, sharing results, scheduling refreshes, and configuring alerts."
 }
